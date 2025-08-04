@@ -12,11 +12,14 @@ def div (a, b):
         return "На ноль делить нельзя"
     return a / b
 
+def pow(a, b):
+    return a ** b
+
 def main():
     while input("Чтобы выйти введите q, чтобы продолжить нажмите enter ") != "q":
         a = int(input("Введите число 1 "))
         b = int(input("Введите чило 2 "))
-        c = input("Введите знак операции: +, -, *, / ")
+        c = input("Введите знак операции: +, -, *, /, ^ ")
 
         if c == "+":
             print(summ(a, b))
@@ -26,6 +29,8 @@ def main():
             print(mul(a, b))
         elif c == "/":
             print(div(a, b))
+        elif c == "^":
+            print(pow(a, b))
         else:
             print("неверый тип операции, попробуёте ещё раз ")
 
